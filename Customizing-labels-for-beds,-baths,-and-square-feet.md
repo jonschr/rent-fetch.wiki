@@ -4,7 +4,8 @@ Luckily, there are hooks in place to do just that. Each of the default filters t
 
 Example for square feet:
 
-`remove_filter( 'apartmentsync_customize_sqft_text', 'apartmentsync_default_beds_text', 10, 1  );
+```
+remove_filter( 'apartmentsync_customize_sqft_text', 'apartmentsync_default_beds_text', 10, 1  );
 add_filter( 'apartmentsync_customize_sqft_text', 'override_sqft_text', 20, 1  );
 function override_sqft_text( $sqft_range ) {	
     
@@ -14,9 +15,12 @@ function override_sqft_text( $sqft_range ) {
 
     return $sqft_range . ' square feet';
 
-}`
+}
+```
 
 Filters for beds and baths:
 
-`remove_filter( 'apartmentsync_customize_baths_text', 'apartmentsync_floorplansgrid_customize_baths_text', 10, 1 );
-remove_filter( 'apartmentsync_customize_beds_text', 'apartmentsync_floorplansgrid_customize_beds_text', 10, 1 );`
+```
+remove_filter( 'apartmentsync_customize_baths_text', 'apartmentsync_floorplansgrid_customize_baths_text', 10, 1 );
+remove_filter( 'apartmentsync_customize_beds_text', 'apartmentsync_floorplansgrid_customize_beds_text', 10, 1 );
+```
