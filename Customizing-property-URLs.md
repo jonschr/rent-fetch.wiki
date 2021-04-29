@@ -22,7 +22,7 @@ function fourstar_remove_incorrect_urls( $url ) {
     if ( empty($url) )
         return null;
     
-    // force http:// to be added to the URL if it's missing
+    // remove this if it's just the default
     if (strpos($url,'fourstarrealty.com') != false)
         $url = null;
         
